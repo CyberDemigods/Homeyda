@@ -1,0 +1,353 @@
+/* ============================================
+   CAREERS — /estekhdam landing + homepage hiring chip
+   Kept separate from style.css so the hiring notice can be
+   switched off without a version cascade across all pages.
+   ============================================ */
+
+/* ---------- Homepage: hero chip + contact note (FA only) ---------- */
+.hiring-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.4rem;
+  padding: 0.5rem 1.1rem;
+  background: rgba(251, 247, 242, 0.92);
+  color: var(--c-charcoal);
+  border: 1px solid var(--c-coral);
+  border-radius: 999px;
+  font-family: var(--f-fa);
+  font-size: 0.92rem;
+  font-weight: 500;
+  box-shadow: 0 10px 30px -14px rgba(26, 22, 20, 0.45);
+  transition: background 0.4s var(--ease), color 0.4s var(--ease), transform 0.4s var(--ease);
+}
+
+.hiring-chip:hover {
+  background: var(--c-charcoal);
+  color: var(--c-cream);
+  transform: translateY(-2px);
+}
+
+/* In the hero it sits above the slider, out of flow, so the centred content doesn't move */
+.hero > .hiring-chip {
+  position: absolute;
+  top: clamp(0.9rem, 2.5vh, 1.6rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.hero > .hiring-chip:hover { transform: translate(-50%, -2px); }
+
+/* Short screens (1366×768 laptops, small phones): the hero logo starts high, keep clear of it */
+@media (max-height: 820px) {
+  .hero > .hiring-chip { top: 0.55rem; padding: 0.32rem 0.9rem; font-size: 0.84rem; }
+}
+
+.hiring-chip__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c-coral-d);
+  box-shadow: 0 0 0 0 rgba(201, 125, 125, 0.6);
+  animation: hiring-pulse 2.2s ease-out infinite;
+}
+
+@keyframes hiring-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(201, 125, 125, 0.6); }
+  70%  { box-shadow: 0 0 0 9px rgba(201, 125, 125, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(201, 125, 125, 0); }
+}
+
+.hiring-note {
+  text-align: center;
+  margin: -1rem auto 3rem;
+  padding: 0 var(--pad-x);
+  font-size: 0.98rem;
+}
+
+.hiring-note a {
+  color: var(--c-coral-d);
+  border-bottom: 1px solid var(--c-coral-l);
+  padding-bottom: 2px;
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.hiring-note a:hover { color: var(--c-charcoal); border-color: var(--c-charcoal); }
+
+/* The job is local to Shiraz and the ad is Persian-only */
+html[lang="en"] .hiring-chip,
+html[lang="en"] .hiring-note { display: none; }
+
+/* ---------- /estekhdam page ---------- */
+a.lang-btn { text-decoration: none; }
+
+.careers {
+  max-width: var(--container);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+}
+
+.careers-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  padding: clamp(2.5rem, 7vh, 5.5rem) 0 clamp(3rem, 8vh, 6rem);
+}
+
+.careers-hero .eyebrow { margin-bottom: 1.1rem; }
+
+.careers-hero h1 {
+  font-family: var(--f-fa);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  line-height: 1.2;
+  color: var(--c-charcoal);
+  margin-bottom: 1.25rem;
+}
+
+.careers-hero__lead {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.9;
+  color: var(--c-ink);
+  max-width: 34em;
+  margin-bottom: 1.6rem;
+}
+
+.careers-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  list-style: none;
+  margin-bottom: 2.2rem;
+}
+
+.careers-tags li {
+  padding: 0.35rem 0.95rem;
+  border-radius: 999px;
+  background: var(--c-cream-d);
+  border: 1px solid var(--c-line);
+  font-size: 0.9rem;
+  color: var(--c-ink);
+}
+
+.careers-tags li.is-accent {
+  background: var(--c-coral-l);
+  border-color: var(--c-coral);
+  color: var(--c-charcoal);
+  font-weight: 600;
+}
+
+.careers-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+/* .btn is inline-flex, which swallows the space in "تماس: <number>" */
+.careers-ctas .btn { gap: 0.4em; }
+
+.careers-hero__media {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 440px);
+}
+
+.careers-hero__media::before {
+  content: "";
+  position: absolute;
+  inset: 8% -7% -6% 9%;
+  background: var(--c-coral-l);
+  border-radius: 28px;
+  z-index: 0;
+}
+
+.careers-hero__media img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 30px 60px -30px rgba(26, 22, 20, 0.45);
+}
+
+.careers-hero__caption {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: -0.75rem;
+  bottom: 1.5rem;
+  padding: 0.55rem 1rem;
+  background: var(--c-cream);
+  border-radius: 12px;
+  font-size: 0.85rem;
+  color: var(--c-ink);
+  box-shadow: 0 14px 30px -16px rgba(26, 22, 20, 0.5);
+}
+
+/* Sections */
+.careers-section {
+  padding: clamp(3.5rem, 9vh, 6.5rem) 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.careers-section .section-head { margin-bottom: 2.75rem; padding: 0; }
+
+.careers-role {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.careers-role p {
+  font-size: 1.1rem;
+  line-height: 2;
+  color: var(--c-ink);
+}
+
+.careers-steps-inline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 0.4rem;
+  list-style: none;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: var(--c-mute);
+}
+
+.careers-steps-inline li { display: inline-flex; align-items: center; gap: 0.4rem; }
+.careers-steps-inline li + li::before { content: "←"; color: var(--c-coral-d); margin-inline-end: 0.4rem; }
+.careers-steps-inline li.is-you { color: var(--c-charcoal); font-weight: 700; }
+
+/* Standard gallery */
+.careers-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.75rem, 1.6vw, 1.25rem);
+}
+
+.careers-gallery figure { margin: 0; }
+
+.careers-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--c-cream-d);
+}
+
+/* Who / how */
+.careers-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.careers-card {
+  padding: clamp(1.75rem, 3.5vw, 2.5rem);
+  background: var(--c-cream-d);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-lg);
+}
+
+.careers-card h2 {
+  font-family: var(--f-fa);
+  font-weight: 700;
+  font-size: 1.45rem;
+  color: var(--c-charcoal);
+  margin-bottom: 1.4rem;
+}
+
+.careers-list,
+.careers-steps {
+  list-style: none;
+  display: grid;
+  gap: 0.95rem;
+}
+
+.careers-list li {
+  position: relative;
+  padding-inline-start: 2rem;
+  line-height: 1.8;
+}
+
+.careers-list li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.45em;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 50%;
+  background: var(--c-coral-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A1614' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 62% no-repeat;
+}
+
+.careers-steps li {
+  position: relative;
+  padding-inline-start: 2.75rem;
+  line-height: 1.8;
+}
+
+/* Persian numerals live in the markup: counter(…, persian) isn't safe on older Safari */
+.careers-steps__n {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.05em;
+  width: 2rem;
+  height: 2rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--c-charcoal);
+  color: var(--c-cream);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Contact */
+.careers-contact .contact__grid {
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.careers-contact__hint {
+  text-align: center;
+  color: var(--c-mute);
+  font-size: 0.95rem;
+}
+
+.careers-contact__hint a {
+  color: var(--c-coral-d);
+  border-bottom: 1px solid var(--c-coral-l);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .careers-hero { grid-template-columns: 1fr; }
+  .careers-hero__media { width: min(100%, 380px); }
+  /* keep the pink backdrop inside the page gutter on phones */
+  .careers-hero__media::before { inset: 7% 6% -4% -3%; }
+  .careers-gallery { grid-template-columns: repeat(2, 1fr); }
+  .careers-cols { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .careers-ctas .btn { width: 100%; }
+  .careers-hero__caption { inset-inline-end: 0.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hiring-chip__dot { animation: none; }
+  .hiring-chip { transition: none; }
+  .hiring-chip:hover { transform: none; }
+  .hero > .hiring-chip:hover { transform: translateX(-50%); }
+}
