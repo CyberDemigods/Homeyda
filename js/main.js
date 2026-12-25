@@ -91,6 +91,11 @@
     const nav = document.querySelector('.nav');
     if (!topbar || !nav) return;
 
+    // The /en/ pages are saved from a rendered page, so they already contain
+    // this button without its listeners. Drop it, or phones show two.
+    const saved = topbar.querySelector('.hamburger');
+    if (saved) saved.remove();
+
     const btn = document.createElement('button');
     btn.className = 'hamburger';
     btn.type = 'button';
