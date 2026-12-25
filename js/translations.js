@@ -19,7 +19,7 @@ window.HOMEYDA_I18N = {
     hero_tagline: "بنتوکیک، کیک تولد و کیک‌های سفارشی — ساخته با وسواس، تقدیم با عشق. هر کیک، یک‌بار، فقط برای شما.",
     hero_cta_order: "ثبت سفارش",
     hero_cta_explore: "مشاهده‌ی گالری",
-    hero_note: "📍 شیراز — خلدبرین · سفارش‌ها از یک هفته قبل پذیرفته می‌شود",
+    hero_note: "📍 شیراز — خلدبرین · سفارش‌ها از سه روز قبل پذیرفته می‌شود",
     hero_scroll: "پایین‌تر",
 
     collections_eyebrow: "— مجموعه‌ها —",
@@ -77,7 +77,7 @@ window.HOMEYDA_I18N = {
 
     contact_eyebrow: "— ثبت سفارش —",
     contact_title: "شیرین‌ترین گفتگو، یک پیامِ ساده است",
-    contact_lead: "سفارش‌ها از یک هفته قبل پذیرفته می‌شود. لطفاً تاریخِ نیاز، تعداد نفرات و ایده‌تان را بفرستید.",
+    contact_lead: "سفارش‌ها از سه روز قبل پذیرفته می‌شود. لطفاً تاریخِ نیاز، تعداد نفرات و ایده‌تان را بفرستید.",
 
     contact_ig_label: "دایرکت اینستاگرام",
     contact_wa_label: "واتس‌اَپ",
@@ -89,7 +89,7 @@ window.HOMEYDA_I18N = {
     info_hours_label: "ساعات کاری",
     info_hours_value: "شنبه تا پنج‌شنبه · ۸:۰۰ — ۱۶:۰۰",
     info_lead_label: "زمانِ سفارش",
-    info_lead_value: "حداقل یک هفته قبل از تاریخِ نیاز",
+    info_lead_value: "حداقل سه روز قبل از تاریخِ نیاز",
 
     contact_abroad_hint: "از خارج از ایران سفارش می‌دهید؟",
     contact_abroad_link: "راهنمای سفارش از خارج ↓",
@@ -121,7 +121,7 @@ window.HOMEYDA_I18N = {
     faq_q5: "حریم خصوصی چه می‌شود؟",
     faq_a5: "هویتِ شما نزدِ ما خصوصی می‌ماند. ما فقط نامِ گیرنده‌ی کیک و آدرسِ تحویل در ایران را می‌دانیم. بقیه‌ی اطلاعات — حتی نامِ خودِ شما اگر بخواهید — لازم نیست.",
     faq_q6: "چقدر قبل از تاریخِ نیاز باید سفارش بدهم؟",
-    faq_a6: "حداقل یک هفته. برای طراحی‌های سفارشی و پیچیده، دو هفته. در ایامِ خاص (یلدا، نوروز، روز مادر، روز زن) سه هفته قبل سفارش بدهید تا جای کافی داشته باشیم.",
+    faq_a6: "حداقل سه روز. اگر طرحِ پیچیده‌ای در ذهن دارید، یا کیک را برای ایامِ خاص (یلدا، نوروز، روز مادر، روز زن) می‌خواهید، هرچه زودتر پیام بدهید تا جای کافی داشته باشیم.",
 
     footer_sub: "Maison de Pâtisserie · Shiraz",
     footer_rights: "تمامی حقوق محفوظ است.",
@@ -148,7 +148,7 @@ window.HOMEYDA_I18N = {
     hero_tagline: "Bento cakes, birthday cakes, and bespoke cakes — crafted with obsession, served with love. Each one built once, just for you.",
     hero_cta_order: "Place an Order",
     hero_cta_explore: "Explore Gallery",
-    hero_note: "📍 Shiraz — Khaldebarin · Orders accepted at least one week in advance",
+    hero_note: "📍 Shiraz — Khaldebarin · Orders accepted at least three days in advance",
     hero_scroll: "Scroll",
 
     collections_eyebrow: "— Collections —",
@@ -206,7 +206,7 @@ window.HOMEYDA_I18N = {
 
     contact_eyebrow: "— Place an Order —",
     contact_title: "The sweetest conversation starts with a simple message",
-    contact_lead: "Orders are accepted at least one week in advance. Please share the date, number of guests, and your idea.",
+    contact_lead: "Orders are accepted at least three days in advance. Please share the date, number of guests, and your idea.",
 
     contact_ig_label: "Instagram Direct",
     contact_wa_label: "WhatsApp",
@@ -218,7 +218,7 @@ window.HOMEYDA_I18N = {
     info_hours_label: "Hours",
     info_hours_value: "Saturday — Thursday · 8:00 — 16:00",
     info_lead_label: "Lead Time",
-    info_lead_value: "Minimum one week before the date",
+    info_lead_value: "Minimum three days before the date",
 
     contact_abroad_hint: "Ordering from outside Iran?",
     contact_abroad_link: "See how to send a cake from abroad ↓",
@@ -250,7 +250,7 @@ window.HOMEYDA_I18N = {
     faq_q5: "What about privacy?",
     faq_a5: "Your identity stays private with us. We only need the recipient's name and the delivery address in Iran. Anything else — even your own name, if you prefer — is unnecessary.",
     faq_q6: "How far in advance should I order?",
-    faq_a6: "At least one week. For custom or intricate designs, two weeks. During peak seasons (Yalda, Nowruz, Mother's Day, Women's Day) please order three weeks ahead so we can secure your slot.",
+    faq_a6: "At least three days. For an intricate design, or for a busy season (Yalda, Nowruz, Mother's Day, Women's Day), message us as early as you can so we can secure your slot.",
 
     footer_sub: "Maison de Pâtisserie · Shiraz",
     footer_rights: "All rights reserved.",
