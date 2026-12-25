@@ -28,7 +28,7 @@ window.HOMEYDA_I18N = {
 
     card_bento_kicker: "برای لحظه‌های دو نفره",
     card_bento_title: "بنتوکیک",
-    card_bento_text: "کیک‌های کوچکِ یک‌نفره یا دو‌نفره، در جعبه‌ای ظریف، با پیامی روی خامه. مناسبِ سالگردها، عذرخواهی‌ها، یا فقط چون امروز روزِ خوبی‌ست.",
+    card_bento_text: "کیک‌های کوچک برای دو تا چهار نفر، در جعبه‌ای ظریف، با پیامی روی خامه. مناسبِ سالگردها، عذرخواهی‌ها، یا فقط چون امروز روزِ خوبی‌ست.",
 
     card_birthday_kicker: "برای جشن‌های خانوادگی",
     card_birthday_title: "کیک تولد",
@@ -157,7 +157,7 @@ window.HOMEYDA_I18N = {
 
     card_bento_kicker: "For moments shared between two",
     card_bento_title: "Bento Cake",
-    card_bento_text: "Small one- or two-person cakes in a delicate box, with a message piped on cream. Perfect for anniversaries, apologies, or simply because today turned out to be a good day.",
+    card_bento_text: "Small cakes for two to four people, in a delicate box, with a message piped on cream. Perfect for anniversaries, apologies, or simply because today turned out to be a good day.",
 
     card_birthday_kicker: "For family celebrations",
     card_birthday_title: "Birthday Cake",
